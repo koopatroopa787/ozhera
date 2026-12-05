@@ -102,7 +102,7 @@ public class MilogAiAnalysisServiceImpl implements MilogAiAnalysisService {
     public void init() {
         String llmUrl = Config.ins().get("llm.url", "");
         String llmToken = Config.ins().get("llm.token", "");
-        String llmModel = Config.ins().get("llm.model", "gpt-5");
+        String llmModel = Config.ins().get("llm.model", "gpt-6.2-sol");
         String llmProviderId = Config.ins().get("llm.provider.id", "azure_openai");
 
         LlmClient llmClient = new LlmClient(llmUrl, llmToken, llmModel, llmProviderId);
